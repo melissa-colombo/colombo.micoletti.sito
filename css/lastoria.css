@@ -1,0 +1,46 @@
+
+.section-text-history{
+  margin-bottom: 64px;
+}
+.section-text-history h2{
+  margin-bottom: 32px;
+}
+.cronology{
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.container-left-text-cronology{
+  position: absolute;
+  left: 0;
+  width: 50%;
+  text-align: end;
+  padding-right: 32px;
+}
+.container-right-text-cronology{
+    position: absolute;
+  right: 0;
+  width: 50%;
+ top: 250px;
+  padding-left: 32px ;
+
+}
+.container-left-text-cronology h4,
+.container-right-text-cronology h4{
+  margin: 16px 0;
+}
+.container-margin1-text-cronology{
+  top: 500px;
+}
+.container-margin2-text-cronology{
+  top:750px;
+}
+.container-margin3-text-cronology{
+  top: 750px;
+}
+.container-margin4-text-cronology{
+  top: 1250px;
+}
+.container-margin3-text-cronology{
+  top: 1500px;
+}
